@@ -3,7 +3,7 @@
 
 count=1
 for param in "$@"; do
-    echo "Parameter: $param"
+    echo "next Parameter: $param"
     count=$(( $count + 1 ))
 done
 
